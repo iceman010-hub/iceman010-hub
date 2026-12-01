@@ -100,8 +100,8 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 | Status | Certification |
 |---|---|
 | ✅ | **CompTIA A+** |
+| ✅ | **Google Cybersecurity Professional Certificate** (Dec 2026) |
 | ✅ | **Red Hat System Administration II (RH134)**, completed via Red Hat Academy |
-| 📚 | **Google Cybersecurity Professional Certificate**, in progress |
 | 📚 | **CompTIA Security+**, in progress |
 | 📚 | **HTB Certified Defensive Security Analyst (CDSA)**, in progress |
 
