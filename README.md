@@ -42,9 +42,9 @@
 > Updated automatically from my homelab change log every 6 hours.
 
 <!--NOW:START-->
-- 🔧 **2026-11-19** · Job finder staged on bot-core
-- 🔧 **2026-11-19** · Syncthing 2.1.7 between the workstation and bot-core
-- 🔧 **2026-11-19** · ops-bot enabled and started
+- 🔧 **2026-12-02** · Default deny between VLANs
+- 🔧 **2026-12-02** · Gateway rule "Allow Ping"
+- 🔧 **2026-12-02** · Gateway filter rule "Lab VLAN - Full Internal Access"
 <!--NOW:END-->
 
 ---
