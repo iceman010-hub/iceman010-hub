@@ -20,7 +20,7 @@
 - 🧪 I run a segmented home lab to practice what I don't touch day to day: network segmentation, intrusion detection, endpoint hardening, and a working SOC pipeline.
 - 🔍 Most interested in **detection engineering**: making an attack show up on the network *and* the host, and mapping what I catch to **MITRE ATT&CK** so the gaps are obvious.
 - 📋 On the **GRC** side, I've run a full CISA CSET assessment against NIST CSF 2.0 and written the policies, incident response, and continuity plans to close what it found.
-- ⚡ Fun fact: there's a tripwire somewhere in my repos. If you go digging, I'll know. 🐤
+- ⚡ Fun fact: Just a fun Easter egg... there's a tripwire somewhere in my repos. If you go digging, I'll know. 🐤
 
 ---
 
