@@ -22,6 +22,6 @@ test('parse newest first and render into the markers', () => {
   const items = parseChanges(md);
   assert.deepEqual(items.map((i) => i.id), ['C-010', 'C-009']);
   const out = replaceSection('top\n<!--NOW:START-->\nold\n<!--NOW:END-->\nbottom', render(items));
-  assert.match(out, /^top\n<!--NOW:START-->\n- 🔧 \*\*2026-11-18\*\* · Wiped Y\n/);
+  assert.match(out, /^top\n<!--NOW:START-->\n- ✅ \*\*2026-11-18\*\* · Wiped Y\n/);
   assert.match(out, /<!--NOW:END-->\nbottom$/);
 });

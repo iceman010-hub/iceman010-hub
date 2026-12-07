@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// update-now.mjs - fills the "Now building" section of README.md from the newest rows of the
+// update-now.mjs - fills the "Latest Lab Changes" section of README.md from the newest rows of the
 // private homelab change log (docs/changes.md). Run by .github/workflows/now.yml every 6 hours.
 //
 // Safety: only the date and a short title of each change are published, and every title is
@@ -58,7 +58,7 @@ export function parseChanges(md) {
 }
 
 export function render(items) {
-  const lines = items.map((i) => `- 🔧 **${i.date}** · ${i.title}`);
+  const lines = items.map((i) => `- ✅ **${i.date}** · ${i.title}`);
   return `${START}\n${lines.join('\n')}\n${END}`;
 }
 

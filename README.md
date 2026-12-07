@@ -18,6 +18,7 @@
 
 - 🖥️ IT Systems Administrator moving into cybersecurity, with an **AAS in Cybersecurity** from Dallas College.
 - 🧪 I run a segmented home lab to practice what I don't touch day to day: network segmentation, intrusion detection, endpoint hardening, and a working SOC pipeline.
+- 🔄 Rebuilding the lab as v2 (Nov 2026): a new Proxmox node runs my automation now, and next Wazuh and Security Onion move to a bigger host with RAIDZ2 storage.
 - 🔍 Most interested in **detection engineering**: making an attack show up on the network *and* the host, and mapping what I catch to **MITRE ATT&CK** so the gaps are obvious.
 - 📋 On the **GRC** side, I've run a full CISA CSET assessment against NIST CSF 2.0 and written the policies, incident response, and continuity plans to close what it found.
 - ⚡ Fun fact: Just a fun Easter egg... there's a tripwire somewhere in my repos. If you go digging, I'll know. 🐤
@@ -37,14 +38,14 @@
 
 ---
 
-### 🔨 Now Building
+### ✅ Latest Lab Changes
 
 > Updated automatically from my homelab change log every 6 hours.
 
 <!--NOW:START-->
-- 🔧 **2026-12-02** · Default deny between VLANs
-- 🔧 **2026-12-02** · Gateway rule "Allow Ping"
-- 🔧 **2026-12-02** · Gateway filter rule "Lab VLAN - Full Internal Access"
+- ✅ **2026-12-02** · Default deny between VLANs
+- ✅ **2026-12-02** · Gateway rule "Allow Ping"
+- ✅ **2026-12-02** · Gateway filter rule "Lab VLAN - Full Internal Access"
 <!--NOW:END-->
 
 ---
@@ -53,10 +54,10 @@
 
 | Skill | Proof | Tools |
 |---|---|---|
-| 🧱 Network segmentation | 8-VLAN home lab with default deny | VLANs, firewall rules |
+| 🧱 Network segmentation | 8-VLAN home lab: default deny between VLANs, Lab VLAN blocked from internal, WAN ping off | VLANs, firewall rules |
 | 🔍 Intrusion detection | 3-layer pipeline: edge → NSM → SIEM | Suricata, Zeek, Security Onion |
-| 🛡️ SIEM & endpoint detection | Lab detection tests mapped to ATT&CK | Wazuh, Sysmon, MITRE ATT&CK |
-| ⚔️ Attack simulation | Attacks run in an isolated lab range | Nmap, Metasploit, Burp Suite |
+| 🛡️ SIEM & endpoint detection | Detection test plan mapped to ATT&CK | Wazuh, Sysmon, MITRE ATT&CK |
+| ⚔️ Attack simulation | Isolated lab range; first ATT&CK-mapped detection test planned | Nmap, Metasploit, Burp Suite |
 | 📋 GRC & risk | CSET vs NIST CSF 2.0, 5 policies, IR + BCP | CSET, NIST CSF 2.0, SANS |
 | 🪪 Identity & endpoints | Day job: cloud-only identity, app packaging, device prep | Entra ID, Intune, Microsoft 365 |
 | 🖥️ Virtualization & Linux | Proxmox node, Ubuntu VMs, RH134 | Proxmox, Ubuntu, RHEL |
@@ -75,7 +76,7 @@
 | 🏠 **[Home Lab & Security Infrastructure](https://github.com/iceman010-hub/homelab)** | Defense in depth: 8-VLAN segmentation, a three-layer detection stack, NetBird remote access with MFA, and a CIA-triad [build guide](https://github.com/iceman010-hub/homelab/blob/main/BUILD-GUIDE.md) so you can build your own |
 | 🧰 **[Rescue & Forensics USB](https://github.com/iceman010-hub/rescue-forensics-usb)** | One-click Windows setup that builds a bootable rescue and forensics USB with Ventoy: 40+ free tools, every download checked against a pinned SHA256, a boot menu sorted by job (backup, disk wipe, hardware tests, forensics, OS install), and guides for Secure Boot and evidence handling |
 | 🛰️ **[ZOS Cybersecurity Infrastructure Proposal](https://github.com/iceman010-hub/zos-cybersecurity-capstone)** | A 119-page security program: CSET assessment, a custom Zero Trust governance framework (AZTOF), five SANS-based policies, IR and continuity plans, and a $1.86M budget |
-| 🤖 **Homelab ops automation** | A Proxmox node running a Discord ops bot, file sync, and scheduled jobs as unprivileged services, documented with change control. The "Now Building" list above comes from it |
+| 🤖 **Homelab ops automation** | A Proxmox node (BIOS-updated, least-privilege API user, temperature alerts) running a Discord ops bot, file sync, and scheduled jobs as unprivileged services, with 24 changes logged per NIST CM-3. The "Latest Lab Changes" list above comes from it |
 
 ---
 
@@ -83,7 +84,7 @@
 
 - 🔨 **Build**: segmented networks, a layered SOC (edge IDS → Security Onion → Wazuh), and identity-based remote access with MFA.
 - 📝 **Document**: written so someone else could run it, from a 119-page security program to a step-by-step lab build guide.
-- 🔧 **Maintain**: close weaknesses as I find them. When my VPN turned out to be key-only, I replaced it with self-hosted NetBird and MFA.
+- ✅ **Maintain**: close weaknesses as I find them. When my VPN turned out to be key-only, I replaced it with self-hosted NetBird and MFA.
 - 🎯 **Security+ foundation**: both featured projects are mapped to the CompTIA Security+ (SY0-701) domains.
 
 ---
