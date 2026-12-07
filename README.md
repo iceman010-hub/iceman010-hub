@@ -60,7 +60,9 @@
 | 📋 GRC & risk | CSET vs NIST CSF 2.0, 5 policies, IR + BCP | CSET, NIST CSF 2.0, SANS |
 | 🪪 Identity & endpoints | Day job: cloud-only identity, app packaging, device prep | Entra ID, Intune, Microsoft 365 |
 | 🖥️ Virtualization & Linux | Proxmox node, Ubuntu VMs, RH134 | Proxmox, Ubuntu, RHEL |
-| ⚙️ Automation | Bots and scheduled jobs with automated tests | Node.js, PowerShell, Bash, systemd |
+| 🔬 Digital forensics | Built a forensics USB: read-only boot, disk imaging, memory capture, Windows artifact parsing | CAINE, PALADIN, FTK Imager, Magnet RAM Capture, Velociraptor, Eric Zimmerman tools |
+| ⚙️ Automation | Bots and scheduled jobs with automated tests | Python, Node.js, PowerShell, Bash, systemd |
+| 📦 Tool packaging & release | One-click installer with hash-verified downloads, versioned GitHub Releases, dry-run mode, and safety checks before any disk is erased | Python, PowerShell, GitHub Releases, SHA256 |
 | 🔐 Secure remote access | Replaced a key-only VPN with MFA access | NetBird, WireGuard |
 | 📝 Change control | Inventory, baseline, and change log per NIST CM-2/3/8 | NIST 800-53, CIS Controls |
 
@@ -71,6 +73,7 @@
 | Highlight | What it shows |
 |---|---|
 | 🏠 **[Home Lab & Security Infrastructure](https://github.com/iceman010-hub/homelab)** | Defense in depth: 8-VLAN segmentation, a three-layer detection stack, NetBird remote access with MFA, and a CIA-triad [build guide](https://github.com/iceman010-hub/homelab/blob/main/BUILD-GUIDE.md) so you can build your own |
+| 🧰 **[Rescue & Forensics USB](https://github.com/iceman010-hub/rescue-forensics-usb)** | One-click Windows setup that builds a bootable rescue and forensics USB with Ventoy: 40+ free tools, every download checked against a pinned SHA256, a boot menu sorted by job (backup, disk wipe, hardware tests, forensics, OS install), and guides for Secure Boot and evidence handling |
 | 🛰️ **[ZOS Cybersecurity Infrastructure Proposal](https://github.com/iceman010-hub/zos-cybersecurity-capstone)** | A 119-page security program: CSET assessment, a custom Zero Trust governance framework (AZTOF), five SANS-based policies, IR and continuity plans, and a $1.86M budget |
 | 🤖 **Homelab ops automation** | A Proxmox node running a Discord ops bot, file sync, and scheduled jobs as unprivileged services, documented with change control. The "Now Building" list above comes from it |
 
@@ -121,12 +124,16 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-B31B1B?style=flat-square)
 ![NIST CSF 2.0](https://img.shields.io/badge/NIST%20CSF%202.0-1E4E8C?style=flat-square)
+![Google SecOps (Chronicle)](https://img.shields.io/badge/Google%20SecOps%20%28Chronicle%29-4285F4?style=flat-square&logo=google&logoColor=white)
+![Velociraptor](https://img.shields.io/badge/Velociraptor-4B5563?style=flat-square)
+![FTK Imager](https://img.shields.io/badge/FTK%20Imager-0F4C81?style=flat-square)
 
 **⚔️ Test:**
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 
 **🖥️ Infrastructure:**
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
@@ -134,6 +141,7 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 ![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
 ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pi-hole&logoColor=white)
+![Ventoy](https://img.shields.io/badge/Ventoy-2E86C1?style=flat-square)
 
 **🪪 Identity & admin:**
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=flat-square)
@@ -147,6 +155,7 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
 </details>
 
