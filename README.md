@@ -152,6 +152,7 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pi-hole&logoColor=white)
 ![Ventoy](https://img.shields.io/badge/Ventoy-2E86C1?style=flat-square)
 ![Ubiquiti UniFi](https://img.shields.io/badge/Ubiquiti%20UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
+![Alta Labs](https://img.shields.io/badge/Alta%20Labs-1F2937?style=flat-square)
 
 **🪪 Identity & admin:**
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square)
