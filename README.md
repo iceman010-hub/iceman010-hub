@@ -111,7 +111,7 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 
 ---
 
-<details>
+<details open>
 <summary><b>🧰 Tools & Stack</b> (click to expand)</summary>
 
 <br>
@@ -124,10 +124,13 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 ![Elastic](https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-B31B1B?style=flat-square)
-![NIST CSF 2.0](https://img.shields.io/badge/NIST%20CSF%202.0-1E4E8C?style=flat-square)
 ![Google SecOps (Chronicle)](https://img.shields.io/badge/Google%20SecOps%20%28Chronicle%29-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Velociraptor](https://img.shields.io/badge/Velociraptor-4B5563?style=flat-square)
 ![FTK Imager](https://img.shields.io/badge/FTK%20Imager-0F4C81?style=flat-square)
+![Microsoft Defender](https://img.shields.io/badge/Microsoft%20Defender-0078D4?style=flat-square)
+![Huntress MDR](https://img.shields.io/badge/Huntress%20MDR-2E7D32?style=flat-square)
+![KnowBe4](https://img.shields.io/badge/KnowBe4-F26722?style=flat-square)
+![Canarytokens](https://img.shields.io/badge/Canarytokens-F5A623?style=flat-square)
 
 **⚔️ Test:**
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
@@ -135,21 +138,30 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Parrot OS](https://img.shields.io/badge/Parrot%20OS-15E0ED?style=flat-square&logo=parrotsecurity&logoColor=black)
 
 **🖥️ Infrastructure:**
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=flat-square)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
 ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pi-hole&logoColor=white)
 ![Ventoy](https://img.shields.io/badge/Ventoy-2E86C1?style=flat-square)
+![Ubiquiti UniFi](https://img.shields.io/badge/Ubiquiti%20UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
 
 **🪪 Identity & admin:**
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square)
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=flat-square)
 ![Microsoft Intune](https://img.shields.io/badge/Microsoft%20Intune-0078D4?style=flat-square)
 ![Microsoft 365 Admin](https://img.shields.io/badge/Microsoft%20365%20Admin-D83B01?style=flat-square)
 ![Jira Admin](https://img.shields.io/badge/Jira%20Admin-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Slack Admin](https://img.shields.io/badge/Slack%20Admin-4A154B?style=flat-square)
+![Datto RMM](https://img.shields.io/badge/Datto%20RMM-199ED9?style=flat-square)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
 
 **⚙️ Automation:**
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -157,6 +169,14 @@ I'm moving from keeping systems running to keeping them safe. Next up:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Microsoft Graph API](https://img.shields.io/badge/Microsoft%20Graph%20API-0078D4?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**📋 GRC & compliance:**
+![NIST CSF 2.0](https://img.shields.io/badge/NIST%20CSF%202.0-1E4E8C?style=flat-square)
+![CISA CSET](https://img.shields.io/badge/CISA%20CSET-005288?style=flat-square)
+![CMMC 2.0](https://img.shields.io/badge/CMMC%202.0-1E4E8C?style=flat-square)
+![NIST SP 800-171](https://img.shields.io/badge/NIST%20SP%20800--171-1E4E8C?style=flat-square)
 
 </details>
 
