@@ -43,9 +43,9 @@
 > Updated automatically from my homelab change log every 6 hours.
 
 <!--NOW:START-->
+- ✅ **2026-12-08** · Gateway
+- ✅ **2026-12-08** · 7050 + bot-core moved to the Servers VLAN
 - ✅ **2026-12-02** · Default deny between VLANs
-- ✅ **2026-12-02** · Gateway rule "Allow Ping"
-- ✅ **2026-12-02** · Gateway filter rule "Lab VLAN - Full Internal Access"
 <!--NOW:END-->
 
 ---
